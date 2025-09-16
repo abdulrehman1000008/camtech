@@ -1,0 +1,12 @@
+act as an senior level developer
+1. Duplicate Files in uiComponentInput Directory
+2. Incorrect Import Path in ProjectDetails Component
+3. Missing Types for Additional Currency Management
+4. Incomplete Row Selection Implementation
+6. Missing Error Handling in Form Validation
+7. Potential Memory Leak in useEffect
+8. Inconsistent State Updates in Project Store
+10. Potential Performance Issues with Debouncing
+
+​i want u to fix this data and remeber that u check the state managenent is done proper througout the application with zustand 
+
